@@ -1,4 +1,2 @@
 # git_test
-"Hello Odin!"
-"Hi"
-ZA WARUDO
+IMA NO DIO NI WA
